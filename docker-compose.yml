@@ -6,7 +6,7 @@ services:
       POSTGRES_PASSWORD: ramit
       POSTGRES_DB: ramit
     ports:
-      - "5432:5432"
+      - "127.0.0.1:5432:5432"
     volumes:
       - postgres-data:/var/lib/postgresql/data
     restart: unless-stopped
